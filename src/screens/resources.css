@@ -1,0 +1,38 @@
+.rs-wrap { position: absolute; left: 0; top: 62px; width: 390px; bottom: 86px; background: var(--color-background); }
+.rs-wrap > .page-head { height: 40px; }
+.rs-content { padding: 16px; display: flex; flex-direction: column; gap: 24px; }
+.rs-content .search-row .ios-search { flex: none; width: 326px; }
+.rs-sec { display: flex; flex-direction: column; gap: 12px; }
+.rs-guides { display: flex; flex-direction: column; gap: 12px; width: 358px; }
+.rs-guide { width: 100%; display: flex; gap: 12px; align-items: flex-start; padding: 11px 12px; background: var(--color-white); border: 1px solid var(--color-section); border-radius: var(--radius-card); text-align: left; }
+.rs-guide-img { position: relative; width: 100px; height: 64px; border-radius: var(--radius-card); overflow: hidden; flex-shrink: 0; }
+.rs-guide-img img { position: absolute; object-fit: cover; }
+.rs-guide-text { flex: 1; align-self: stretch; height: 64px; display: flex; flex-direction: column; justify-content: space-between; }
+.rs-guide-foot { display: flex; justify-content: space-between; align-items: center; font-weight: 500; font-size: 10px; line-height: 1.25; color: var(--color-paragraphs); }
+.rs-row { display: flex; gap: 8px; overflow-x: auto; margin-right: -16px; padding-right: 16px; scrollbar-width: none; }
+.rs-row::-webkit-scrollbar { display: none; }
+.rs-card { width: 144px; height: 165px; flex-shrink: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 12px; background: var(--color-white); border: 1px solid var(--color-section); border-radius: var(--radius-card); text-align: left; }
+.rs-card-top { display: flex; flex-direction: column; gap: 8px; }
+.rs-thumb { position: relative; height: 64px; width: 100%; border-radius: var(--radius-card); overflow: hidden; }
+.rs-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.rs-card-title { width: 120px; font-weight: 700; font-size: 12px; line-height: 1.25; color: #1a1a1a; text-transform: capitalize; }
+.rs-card-foot { display: flex; justify-content: space-between; align-items: center; }
+.rs-tag { height: 16px; display: inline-flex; align-items: center; padding: 0 8px; border-radius: 12px; font-weight: 500; font-size: 10px; color: #1a1a1a; }
+.ar-head { width: 100%; display: flex; gap: 12px; align-items: flex-start; padding: 0 16px 15px; }
+.ar-head-text { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.ar-kicker { font-weight: 700; font-size: 12px; line-height: normal; color: var(--color-action); }
+.ar-h1 { font-size: 24px; line-height: 26px; letter-spacing: -0.24px; color: #1a1a1a; font-weight: 500; }
+.ar-sheet { width: 100%; background: var(--color-background); border-radius: 24px 24px 0 0; padding: 24px 16px; display: flex; flex-direction: column; gap: 16px; }
+.ar-hero { position: relative; height: 80px; border-radius: var(--radius-lg); background: #ffe1e1; overflow: hidden; }
+.ar-hero img { position: absolute; left: 116px; top: 0; width: 125px; height: 103px; object-fit: cover; mix-blend-mode: darken; }
+.ar-card { display: flex; flex-direction: column; gap: 12px; padding: 16px 12px; background: var(--color-white); border: 1px solid var(--color-section); border-radius: var(--radius-lg); }
+.ar-label { display: flex; gap: 8px; align-items: center; font-weight: 600; font-size: 12px; line-height: normal; color: var(--color-action); }
+.ar-p { font-weight: 500; font-size: 12px; line-height: 1.5; color: #1a1a1a; }
+.ar-p p + p { margin-top: 8px; }
+.ar-starters { display: flex; flex-direction: column; gap: 8px; }
+.ar-starter-wrap { display: flex; flex-direction: column; gap: 8px; }
+.ar-starter { display: flex; gap: 8px; align-items: flex-start; text-align: left; font-weight: 500; font-size: 12px; line-height: 1.5; letter-spacing: -0.04px; color: var(--color-label); }
+.ar-starter.used > span:last-child { color: var(--color-paragraphs); }
+.ar-num { margin-top: 3px; width: 14px; height: 14px; flex-shrink: 0; border-radius: var(--radius-pill); background: var(--color-action); color: var(--color-white); font-weight: 600; font-size: 8px; line-height: 1; display: flex; align-items: center; justify-content: center; }
+.ar-list { padding-left: 18px; font-weight: 500; font-size: 12px; line-height: 1.5; color: var(--color-label); list-style: disc; }
+.ar-list li + li { margin-top: 8px; }

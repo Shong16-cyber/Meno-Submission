@@ -1,0 +1,36 @@
+.recap-intro-body { position: absolute; left: calc(50% + 0.5px); transform: translateX(-50%); top: 463px; width: 313px; display: flex; flex-direction: column; align-items: center; gap: 40px; }
+.recap-intro-text { font-size: 24px; line-height: 33px; color: var(--color-ink); text-align: center; }
+.recap-intro-actions { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.recap-past { font-weight: 600; font-size: 14px; line-height: 22px; color: var(--color-paragraphs); }
+
+.recap-section { left: 0; width: 390px; padding: 24px 16px; display: flex; flex-direction: column; gap: 24px; }
+.recap-h2 { font-size: 24px; line-height: 28px; color: var(--color-ink); font-weight: 500; }
+.recap-copy { font-weight: 500; font-size: 14px; line-height: 25px; color: var(--color-body); }
+.recap-copy p + p { margin-top: 10px; }
+.recap-group { display: flex; flex-direction: column; gap: 12px; }
+.recap-label { font-weight: 600; font-size: 14px; line-height: 22px; color: var(--color-body); }
+.recap-tip { display: flex; flex-direction: column; gap: 8px; }
+.recap-tip-title { font-size: 18px; line-height: 1; color: var(--color-ink); white-space: nowrap; }
+.recap-tip-body { font-weight: 500; font-size: 14px; line-height: 1.5; color: var(--color-body); }
+
+.media-row { display: flex; gap: 12px; align-items: center; width: 306px; text-align: left; }
+.media-row img { border-radius: var(--radius-card); object-fit: cover; flex-shrink: 0; }
+.media-row-text { display: flex; flex-direction: column; gap: 4px; flex: 1; font-weight: 600; }
+.media-kind { font-size: 12px; line-height: 1; color: var(--color-meta); }
+.media-title { font-size: 14px; line-height: 1.25; color: var(--color-body); }
+
+.post-row { display: flex; flex-direction: column; gap: 8px; flex: 1; text-align: left; }
+.post-row-title { font-weight: 600; font-size: 14px; line-height: 1.2; color: var(--color-body); }
+.post-row-meta { display: flex; align-items: center; gap: 4px; font-weight: 600; font-size: 12px; line-height: 1; color: var(--color-meta); }
+
+/* Recap intro entrance */
+.ri-art, .ri-arc { position: absolute; inset: 0; pointer-events: none; }
+.ri-art { background: var(--color-hero); animation: riArt 1100ms cubic-bezier(.65,0,.25,1) 650ms both; }
+.ri-arc { animation: riArc 1100ms cubic-bezier(.65,0,.25,1) 650ms both; }
+@keyframes riArt { from { transform: translateY(190px) scale(1.12); } to { transform: none; } }
+@keyframes riArc { from { transform: translateY(480px); } to { transform: none; } }
+.ri-body > * { animation: riUp 600ms cubic-bezier(.2,.8,.2,1) both; }
+.ri-body > :nth-child(1) { animation-delay: 1550ms; }
+.ri-body > :nth-child(2) { animation-delay: 1850ms; }
+@keyframes riUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ri-art, .ri-arc, .ri-body > * { animation: none; } }

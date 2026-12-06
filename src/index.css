@@ -1,0 +1,63 @@
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/600.css";
+@import "@fontsource/manrope/700.css";
+@import "@fontsource/newsreader/500.css";
+@import "./tokens/tokens.css";
+@import "./components/components.css";
+@import "./demo/demo.css";
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; }
+@supports (height: 100dvh) { html, body, #root { height: 100dvh; } }
+body { background: #2b2623; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; text-align: inherit; }
+input, textarea { font: inherit; color: inherit; border: 0; outline: none; background: transparent; resize: none; }
+img { display: block; }
+.serif { font-family: var(--font-serif); font-weight: 500; }
+.sans { font-family: var(--font-sans); }
+.abs { position: absolute; }
+
+.stage { height: 100%; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.frame { width: 402px; height: 856px; flex-shrink: 0; padding: 6px; border-radius: 60px; transform-origin: center;
+  /* brushed titanium rim: soft highlights on the corners, darker along the long edges */
+  background: linear-gradient(140deg, #9a9da2 0%, #e6e8eb 9%, #6d7075 22%, #3b3d40 40%, #2c2d30 55%, #55585c 72%, #d4d7db 88%, #8b8e93 100%);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.45), inset 0 0 0 2.5px rgba(0,0,0,.35), 0 0 0 1px #141414, 0 30px 80px rgba(0,0,0,.45); }
+.frame > .device { border-radius: 54px; box-shadow: 0 0 0 2px #050505; }
+.device { position: relative; width: 390px; height: 844px; overflow: hidden; background: var(--color-background); }
+.screen-enter { position: absolute; inset: 0; animation: screenIn 200ms ease-out; }
+@keyframes screenIn { from { opacity: 0.35; } to { opacity: 1; } }
+.screen-enter.sheet-up { z-index: 7; animation: sheetUp 540ms cubic-bezier(.32,.72,0,1) both; box-shadow: 0 -8px 30px rgba(40,30,20,.18); border-radius: 28px 28px 0 0; overflow: hidden; }
+.screen-enter.sheet-down { z-index: 7; animation: sheetDown 420ms cubic-bezier(.32,.72,0,1) both; pointer-events: none; border-radius: 28px 28px 0 0; overflow: hidden; }
+.screen-enter.no-fade { animation: none; }
+.screen-enter.sheet-under { z-index: 1; }
+.screen-enter.sheet-under::after { content: ''; position: absolute; inset: 0; z-index: 10; background: #000; animation: dimIn 540ms ease both; pointer-events: none; }
+@keyframes sheetUp { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes sheetDown { from { transform: none; } to { transform: translateY(100%); } }
+@keyframes dimIn { from { opacity: 0; } to { opacity: .25; } }
+.tab-slot { position: absolute; left: 0; top: 0; width: 0; height: 0; z-index: 6; }
+.bare .screen-enter { animation: none; }
+.bare { width: 390px; height: 844px; }
+.jump { position: absolute; left: 20px; top: 20px; display: flex; flex-direction: column; gap: 6px; color: #e9ded6; font-family: var(--font-sans); }
+.jump-title { font-weight: 700; font-size: 13px; letter-spacing: .02em; }
+.jump select { font: inherit; font-size: 13px; padding: 6px 8px; border-radius: 8px; border: 1px solid #5a514b; background: #3a332f; color: #f4ece6; }
+.jump-hint { font-size: 11px; opacity: .6; }
+@media (max-width: 700px) { .jump { display: none; } }
+
+/* Dynamic Island (same as the iOS lock screen) */
+.island { position: absolute; left: 50%; top: 11px; width: 124px; height: 36px; margin-left: -62px; border-radius: 20px; background: #000; z-index: 50; pointer-events: none; }
+.bare .island { display: none; }
+
+/* Monthly Recap: pages slide sideways; one shared header keeps the dots steady */
+.screen-enter.slide-in-fwd { z-index: 2; animation: slideInFwd 500ms cubic-bezier(.32,.72,0,1) both; }
+.screen-enter.slide-out-fwd { z-index: 1; animation: slideOutFwd 500ms cubic-bezier(.32,.72,0,1) both; pointer-events: none; }
+.screen-enter.slide-in-back { z-index: 2; animation: slideInBack 500ms cubic-bezier(.32,.72,0,1) both; }
+.screen-enter.slide-out-back { z-index: 1; animation: slideOutBack 500ms cubic-bezier(.32,.72,0,1) both; pointer-events: none; }
+@keyframes slideInFwd { from { transform: translateX(100%); } to { transform: none; } }
+@keyframes slideOutFwd { from { transform: none; } to { transform: translateX(-100%); } }
+@keyframes slideInBack { from { transform: translateX(-100%); } to { transform: none; } }
+@keyframes slideOutBack { from { transform: none; } to { transform: translateX(100%); } }
+.device .screen-enter .recap-header { visibility: hidden; }
+.recap-hdr-layer { position: absolute; left: 0; top: 0; width: 390px; z-index: 9; }
+.recap-hdr-layer.hdr-up { animation: sheetUp 540ms cubic-bezier(.32,.72,0,1) both; }
+.recap-hdr-layer.hdr-down { animation: sheetDown 420ms cubic-bezier(.32,.72,0,1) both; pointer-events: none; }
+

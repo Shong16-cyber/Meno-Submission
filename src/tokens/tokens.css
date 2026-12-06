@@ -1,0 +1,47 @@
+/* Design tokens — derived only from Figma file j8kKCyxvxAMHYZAKCpqTcz (variables + recurring raw values) */
+:root {
+  /* Figma variables */
+  --color-background: #fdf9f6;   /* Background */
+  --color-section: #f1e8e1;      /* Section */
+  --color-action: #f06131;       /* Action */
+  --color-paragraphs: #81776f;   /* Paragraphs */
+  --color-footnote: #348d50;     /* Footnote */
+  --color-surface: #d9d9d9;      /* Surface */
+  --color-label: #000000;        /* Labels/Primary */
+  --color-accent-blue: #0088ff;  /* Accents/Blue */
+
+  /* Recurring raw values in the screens */
+  --color-hero: #feede0;         /* peach hero background */
+  --color-tip: #efd8c6;          /* speech-bubble tip card */
+  --color-tip-text: #615750;
+  --color-ink: #212121;          /* headings */
+  --color-body: #696969;         /* body copy */
+  --color-meta: #bbbaba;         /* captions, counts */
+  --color-muted: #999999;        /* date dividers */
+  --color-white: #ffffff;
+  --color-avatar-tint: rgba(255, 115, 0, 0.2);
+
+  /* Type */
+  --font-serif: "Reckless Standard M-TRIAL", "Reckless Standard", "Reckless", "Newsreader", Georgia, serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-serif-neue: "Reckless Neue TRIAL", "Reckless Neue", "Newsreader", Georgia, serif;
+  --font-ios: "SF Pro Text", -apple-system, "Inter", system-ui, sans-serif;
+
+  /* Radii */
+  --radius-pill: 999px;
+  --radius-card: 8px;
+  --radius-lg: 12px;
+
+  /* Space */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-10: 40px;
+
+  /* Device */
+  --device-w: 390px;
+  --device-h: 844px;
+}

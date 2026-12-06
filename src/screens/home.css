@@ -1,0 +1,12 @@
+.home-hero { position: absolute; left: -1px; top: 0; width: 391px; height: calc(var(--mh, 844px) - 145px); background: var(--color-hero); }
+.home-title { position: absolute; left: 24px; top: 135px; font-size: 32px; line-height: 22px; color: var(--color-label); white-space: nowrap; font-weight: 500; }
+.home-avatar { position: absolute; left: 24px; top: 54px; width: 40px; height: 40px; border-radius: var(--radius-pill); background: var(--color-action); color: var(--color-white); font-weight: 500; font-size: 16px; line-height: 1; display: flex; align-items: center; justify-content: center; }
+.home-tip { position: absolute; left: calc(20% + 8px); top: 260px; width: 218px; display: flex; flex-direction: column; align-items: center; }
+.home-tip-card { width: 100%; background: var(--color-tip); border-radius: var(--radius-lg); padding: 12px; color: var(--color-tip-text); font-size: 14px; line-height: 22px; text-align: center; white-space: nowrap; }
+.home-tip-tail { transform: rotate(180deg); }
+.home-input { position: absolute; left: 0; top: calc(var(--mh, 844px) - 154px); cursor: pointer; }
+
+/* Flowers sway gently from the stems' base, as in the agent demo video */
+.home-flowers { transform-origin: 50% 100%; animation: sway 4s ease-in-out infinite alternate; }
+@keyframes sway { from { transform: rotate(-2deg); } to { transform: rotate(2deg); } }
+@media (prefers-reduced-motion: reduce) { .home-flowers { animation: none; } }

@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group">
+<path id="Vector" d="M10.5 21C16.299 21 21 16.299 21 10.5C21 4.70101 16.299 0 10.5 0C4.70101 0 0 4.70101 0 10.5C0 16.299 4.70101 21 10.5 21Z" fill="#81776F"/>
+<g id="Vector_2">
+<path d="M6.16667 10.6667H15.1667Z" fill="#81776F"/>
+<path d="M6.16667 10.6667H15.1667" stroke-linecap="round" stroke-linejoin="round" stroke="#FDF9F6"/>
+</g>
+<g id="Vector_3">
+<path d="M10.6667 6.16666V15.1667Z" fill="#81776F"/>
+<path d="M10.6667 6.16666V15.1667" stroke-linecap="round" stroke-linejoin="round" stroke="#FDF9F6"/>
+</g>
+</g>
+</svg>
