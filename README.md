@@ -13,6 +13,7 @@ CLOVER listens first (the CARE protocol: Connect, Affirm, Reflect & ask, Explore
 |---|---|
 | ▶️ **Try the MVP** | https://claude.ai/artifact/6zf2oxCzDdzYCPzuT8CWyi |
 | 🎬 **Video demo** | https://youtu.be/ao5QqCHJhWw |
+| 📊 **Pitch deck** | [Google Slides](https://docs.google.com/presentation/d/1vPhRnZyMG-yGJBeG3_bhYYO5wOBTjuZYC8L7be8hZSs/edit?usp=sharing) |
 | 📄 **Project writeup** | [CLOVER Writeup (Google Doc)](https://docs.google.com/document/d/1w3vp3rXLHsis79_Q8onPOfoURZsFxPd8BCF0hPbBd_g/edit) |
 | 🧪 **Agent test & evaluation** | [Google Drive folder](https://drive.google.com/drive/folders/1PiAxWjsVy_m9y5ny-PpfJ8TNMOULyhtg?usp=drive_link) |
 
