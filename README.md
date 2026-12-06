@@ -9,13 +9,16 @@ CLOVER listens first (the CARE protocol: Connect, Affirm, Reflect & ask, Explore
 
 ## Links
 
-| | |
+Submission components, in the order of the WHRAC final package:
+
+| Component | Link |
 |---|---|
-| ▶️ **Try the MVP** | https://claude.ai/artifact/6zf2oxCzDdzYCPzuT8CWyi |
-| 🎬 **Video demo** | https://youtu.be/ao5QqCHJhWw |
-| 📊 **Pitch deck** | [Google Slides](https://docs.google.com/presentation/d/1vPhRnZyMG-yGJBeG3_bhYYO5wOBTjuZYC8L7be8hZSs/edit?usp=sharing) |
-| 📄 **Project writeup** | [CLOVER Writeup (Google Doc)](https://docs.google.com/document/d/1w3vp3rXLHsis79_Q8onPOfoURZsFxPd8BCF0hPbBd_g/edit) |
-| 🧪 **Agent test & evaluation** | [Google Drive folder](https://drive.google.com/drive/folders/1PiAxWjsVy_m9y5ny-PpfJ8TNMOULyhtg?usp=drive_link) |
+| 1. ▶️ **MVP or workflow** | [Try the CLOVER agent](https://claude.ai/artifact/6zf2oxCzDdzYCPzuT8CWyi) · this repo (README, example input/output, steps to run) |
+| 2. 🎬 **Recorded demonstration** | [2–3 min video demo](https://youtu.be/ao5QqCHJhWw) |
+| 3. 📄 **Project writeup** | [CLOVER Writeup (Google Doc)](https://docs.google.com/document/d/1w3vp3rXLHsis79_Q8onPOfoURZsFxPd8BCF0hPbBd_g/edit) |
+| 4. 📊 **Pitch deck** | [Google Slides](https://docs.google.com/presentation/d/1vPhRnZyMG-yGJBeG3_bhYYO5wOBTjuZYC8L7be8hZSs/edit?usp=sharing) |
+
+Supporting material: 🧪 [Agent test & evaluation (Google Drive folder)](https://drive.google.com/drive/folders/1PiAxWjsVy_m9y5ny-PpfJ8TNMOULyhtg?usp=drive_link) · baseline test code in [`baseline_test/`](baseline_test/)
 
 ## What's in this repo
 
